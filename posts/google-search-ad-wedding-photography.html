@@ -553,8 +553,14 @@
             border-top: 1px dashed var(--border-color);
             padding-top: 20px;
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: 16px;
+        }
+
+        @media (max-width: 640px) {
+            .keyword-matrix-wrap {
+                grid-template-columns: 1fr;
+            }
         }
 
         .keyword-card {
@@ -794,9 +800,15 @@
         /* Ad Slot Character Cards Grid */
         .ad-slot-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: 18px;
             margin: 24px 0;
+        }
+
+        @media (max-width: 640px) {
+            .ad-slot-grid {
+                grid-template-columns: 1fr;
+            }
         }
 
         .ad-slot-card {
@@ -805,6 +817,8 @@
             border-radius: var(--radius-md);
             padding: 20px;
             box-shadow: var(--shadow-sm);
+            display: flex;
+            flex-direction: column;
         }
 
         .ad-slot-top {
@@ -833,6 +847,8 @@
             background: rgba(78, 107, 93, 0.14);
             padding: 3px 8px;
             border-radius: 99px;
+            white-space: nowrap;
+            flex-shrink: 0;
         }
 
         .ad-slot-copy {
@@ -1272,7 +1288,7 @@
 
                 <!-- Hero Image -->
                 <div class="hero-image-wrap">
-                    <img src="../images/wedding_search_ad_hero.jpg" alt="Student marketing desk with a laptop displaying a Google Search Ad wireframe and a notebook sketching volume vs intent">
+                    <img src="../images/wedding_search_ad_hero.jpg" alt="Sunlit studio desk with a mirrorless camera, Indian wedding photo prints, marigold blossoms, and a laptop displaying a Google Sponsored search ad wireframe">
                     <div class="hero-caption">
                         Figure 1: Balancing search volume, buyer intent, and 30-character headline limits while planning a local Google Search Ad.
                     </div>
