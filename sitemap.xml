@@ -1,45 +1,112 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://padmajabloop.vercel.app/</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://padmajabloop.vercel.app/images/hero_desk_art.jpg</image:loc>
+      <image:title>Padmaja's Digital Marketing Blog and Case Study Workspace</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://padmajabloop.vercel.app/images/digital_marketing_vector.jpg</image:loc>
+      <image:title>Padmaja Senthil Digital Marketing Strategist Illustration</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://padmajabloop.vercel.app/case-studies</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://padmajabloop.vercel.app/images/hero_desk_art.jpg</image:loc>
+      <image:title>Published Digital Marketing Case Studies and Teardowns</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://padmajabloop.vercel.app/archive</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://padmajabloop.vercel.app/images/hero_desk_art.jpg</image:loc>
+      <image:title>Digital Marketing Blog Archive and Learning Journal</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://padmajabloop.vercel.app/posts/google-search-ad-wedding-photography</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://padmajabloop.vercel.app/images/wedding_search_ad_hero.jpg</image:loc>
+      <image:title>Google Search Ad Copywriting and Keyword Intent Case Study</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://padmajabloop.vercel.app/images/wedding_ad_editing_mockup.jpg</image:loc>
+      <image:title>Google Search Ad Draft vs Final Character Limit Edit Mockup</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://padmajabloop.vercel.app/images/wedding_ad_poster_creative.jpg</image:loc>
+      <image:title>Lens and Light Bangalore Wedding Photography Ad Mockup</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://padmajabloop.vercel.app/posts/google-ads-auction-buyer-intent</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://padmajabloop.vercel.app/images/google_ads_auction_hero.jpg</image:loc>
+      <image:title>Inside the Google Ads Auction Live Search Audit Case Study</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://padmajabloop.vercel.app/images/serp_above_fold_visual.jpg</image:loc>
+      <image:title>Above the Fold Sponsored Ads vs Organic SERP Placement Diagram</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://padmajabloop.vercel.app/posts/ai-ad-campaign-portfolio</loc>
-    <lastmod>2026-10-14</lastmod>
+    <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://padmajabloop.vercel.app/images/ai_ad_campaign_hero.jpg</image:loc>
+      <image:title>AI Ad Campaign Planning with ChatGPT and Gemini</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://padmajabloop.vercel.app/images/gemini_ad_face_preview.jpg</image:loc>
+      <image:title>Gemini Human-Face UGC Video Ad Persona</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://padmajabloop.vercel.app/posts/website-ab-testing-mobile-ux</loc>
-    <lastmod>2026-08-27</lastmod>
+    <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://padmajabloop.vercel.app/images/ab_testing_hero.jpg</image:loc>
+      <image:title>Beginner Guide to Website A/B Testing and Mobile UX Optimization</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://padmajabloop.vercel.app/posts/cafe-reve-auroville</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://padmajabloop.vercel.app/images/rev_cafe_hero.jpg</image:loc>
+      <image:title>Cafe Reve Auroville Instagram Growth Strategy and Social Media Audit</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://padmajabloop.vercel.app/images/marketing_funnel_infographic.jpg</image:loc>
+      <image:title>Instagram Customer Journey Marketing Funnel Infographic</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://padmajabloop.vercel.app/images/optimization_plan_infographic.jpg</image:loc>
+      <image:title>3-Step Profile Optimization Framework Infographic</image:title>
+    </image:image>
   </url>
 </urlset>
