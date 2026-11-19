@@ -457,23 +457,24 @@
             background: var(--bg-surface);
             border: 1px solid var(--border-color);
             border-radius: var(--radius-md);
-            padding: 18px;
+            padding: 22px 18px;
             position: relative;
             box-shadow: var(--shadow-sm);
+            text-align: center;
         }
 
         .flow-step-badge {
-            display: inline-block;
-            width: 28px;
-            height: 28px;
-            line-height: 28px;
-            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
             border-radius: 50%;
             background: var(--accent-terracotta-soft);
             color: var(--accent-terracotta);
-            font-weight: 700;
-            font-size: 0.85rem;
-            margin-bottom: 12px;
+            font-weight: 800;
+            font-size: 18px;
+            margin: 0 auto 14px;
         }
 
         .flow-step-card h5 {
@@ -627,52 +628,24 @@
         }
 
         .screenshot-body {
-            padding: 20px;
-            display: grid;
-            grid-template-columns: 1.15fr minmax(0, 1fr);
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
             gap: 24px;
-            align-items: center;
-        }
-
-        @media (max-width: 720px) {
-            .screenshot-body {
-                grid-template-columns: 1fr;
-            }
         }
 
         .screenshot-img-wrap {
+            width: 100%;
             border-radius: var(--radius-sm);
             overflow: hidden;
             border: 1px solid var(--border-color);
             background: var(--bg-subtle);
-            cursor: pointer;
-            position: relative;
         }
 
         .screenshot-img-wrap img {
             width: 100%;
             height: auto;
             display: block;
-            transition: opacity 0.2s ease;
-        }
-
-        .screenshot-img-wrap:hover img {
-            opacity: 0.92;
-        }
-
-        .zoom-badge {
-            position: absolute;
-            bottom: 8px;
-            right: 8px;
-            background: rgba(0, 0, 0, 0.75);
-            color: #fff;
-            padding: 4px 8px;
-            border-radius: 4px;
-            font-size: 0.72rem;
-            display: flex;
-            align-items: center;
-            gap: 4px;
-            backdrop-filter: blur(4px);
         }
 
         .screenshot-details {
@@ -1241,19 +1214,15 @@
                         Looking closely at ad placement across every search made one pattern unmistakable: in B2B software search, the battle happens at the very top of the screen.
                     </p>
 
-                    <!-- Visual Diagram Card with Zoom Lightbox -->
+                    <!-- Visual Diagram Card (Full-Size Image Above Content) -->
                     <div class="screenshot-card">
                         <div class="screenshot-header">
                             <span class="brand-tag sage">SERP Layout Observation</span>
                             <span style="font-size: 0.8rem; color: var(--text-subtle);">Desktop Placement Across All Tested Queries</span>
                         </div>
                         <div class="screenshot-body">
-                            <div class="screenshot-img-wrap" onclick="openModal('../images/serp_above_fold_visual.jpg', 'Above the Fold vs Below the Fold Paid Search Layout')">
+                            <div class="screenshot-img-wrap">
                                 <img src="../images/serp_above_fold_visual.jpg" alt="Diagram showing Sponsored Ads concentrated above the fold above organic results with zero bottom-of-page ads">
-                                <div class="zoom-badge">
-                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
-                                    Tap to zoom
-                                </div>
                             </div>
                             <div class="screenshot-details">
                                 <h4>Top-Heavy Competition & Full-SERP Synergy</h4>
